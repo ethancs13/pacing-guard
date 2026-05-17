@@ -1,0 +1,10 @@
+bin/
+gen/
+mir/
+internal-mir/
+*.prg
+*.prg.debug.xml
+
+# Claude
+.claude/
+CLAUDE.md
